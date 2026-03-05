@@ -1,16 +1,13 @@
-# React + Vite
+#Built a Google Search Suggestions app by applying the concepts of react js such as "functional" and "class" Componets , react states (controlled and uncontrolled) ,basics of javascript , HTML/CSS , etc .
+<img width="1919" height="868" alt="image" src="https://github.com/user-attachments/assets/bed3e1eb-f1e0-43cd-8c38-01de43eed3ee" />
+#Functionalities : The app has the following functionalities- 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+1. Initially, all suggestions in the suggestionsList are displayed
+2. When a value is provided in the search input, then displays the suggestions which includes the search input irrespective of case
+3. When the arrow of a suggestion is clicked, then the value of the search input is updated with the respective suggestion clicked
+4. The GoogleSuggestions component receives the suggestionsList as a prop. It consists of a list of suggestion objects with the following properties in each suggestion object
 
-Currently, two official plugins are available:
+{Key:Data Type} = {id:Number} , {suggestion:String}
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
-
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Deployement : 
