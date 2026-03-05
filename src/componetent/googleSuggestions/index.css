@@ -1,0 +1,64 @@
+/* Write your CSS here */
+.container1 {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.img-container {
+  width: 240px;
+  height: 90px;
+  background-size: cover;
+  margin: 30px;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 1px 8px 0px;
+  border-radius: 20px;
+}
+
+.search-bar {
+  padding: 15px;
+  border: none;
+  /* font-family: 'Roboto'; */
+  width: 500px;
+  box-sizing: border-box;
+  font-size: 16px;
+  border-radius: 20px;
+}
+
+.container3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  padding: 20px;
+}
+
+input:focus {
+  outline: none;
+  border: none;
+}
+
+.search-icon {
+  height: 30px;
+  width: 30px;
+  background-size: cover;
+}
+
+.container5 {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
